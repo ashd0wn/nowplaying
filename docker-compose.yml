@@ -1,0 +1,8 @@
+services:
+  cli:
+    image: pheme/nowplaying:latest
+    build:
+      context: .
+    volumes:
+      - ./:/app
+    command: composer test
